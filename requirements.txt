@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pillow
+numpy
+scipy
+scikit-learn
+opencv-python
+onnxruntime
+psutil
+tqdm
+openai-whisper

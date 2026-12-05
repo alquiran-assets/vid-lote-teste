@@ -1,0 +1,26 @@
+VID LOTE
+
+COMO ABRIR
+Clique duas vezes em "Vid Lote" na area de trabalho (ou em iniciar.bat nesta pasta). O navegador abre sozinho em http://127.0.0.1:8765. Deixe a janela preta aberta enquanto usa.
+
+ABA "FRASES EM LOTE" (menu da esquerda)
+1. Arraste o video (um so, ex: ela no carro).
+2. Cole as frases (uma por linha) ou solte um arquivo TXT na caixa. Clique em "Montar lista". Da pra editar, remover e adicionar frases.
+3. Escolha o estilo do texto olhando a previa: Reto (branco, embaixo), Serifado (creme com brilho amarelo, no meio) ou Olho de peixe (lilas, levemente arqueado, na parte de baixo, como o REF.mp4).
+4. Escolha a trilha de cada copia (por pasta) ou use "Mesma trilha em todos" / "Trilhas diferentes em sequencia".
+5. Clique em "Gerar". Acompanhe o progresso e baixe cada copia ou "Exportar todos (zip)".
+O video sai no formato Reels (1080 de largura, ate 30 fps), com a duracao do original.
+
+MUSICAS (menu "Musicas")
+"Importar pasta do PC": cole o caminho completo da pasta de trilhas (ex: D:\Musicas\Trilhas). As subpastas viram as pastas da biblioteca. Os arquivos originais nao sao movidos nem apagados; o que ja foi importado e ignorado.
+
+FERRAMENTAS OPCIONAIS (pasta ferramentas, tela "Escolher edicao")
+- Motor de corte: "Vid Lote" (padrao, igual a antes) ou "Auto-Editor" (programa gratuito, ferramentas\auto-editor). Com Auto-Editor da para ligar "Cortar tambem trecho parado" (tira trechos sem movimento na imagem).
+- "Legenda precisa (WhisperX)": depois da transcricao, acerta o tempo de cada palavra (ferramentas\whisperx, Python 3.11 separado). Na primeira vez baixa o modelo de portugues (cerca de 1,2 GB) e demora mais.
+- Se a ferramenta faltar ou der erro, o video sai mesmo assim com o motor normal e o motivo fica no log.txt da edicao.
+- Ligadas so quando voce escolher; desligadas, o resultado e o mesmo de antes.
+
+OUTROS
+- Fonte do texto serifado: Instrument Serif (licenca OFL, em app\fonts). Letra reta: Inter.
+- Videos, musicas e copias geradas ficam so neste PC, na pasta data (nao vai para o GitHub).
+- Se uma copia der erro, use "Refazer" nela.

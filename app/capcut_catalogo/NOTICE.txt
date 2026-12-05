@@ -1,0 +1,19 @@
+Catálogo de transições e animações de texto do CapCut (catalogo.json)
+
+Origem: projeto open source VectCutAPI, módulo pyJianYingDraft/metadata
+(arquivos capcut_transition_meta.py e capcut_text_animation_meta.py, versão CapCut internacional).
+Licença do projeto de origem: Apache License 2.0 (cópia em LICENSE, nesta pasta).
+
+O que foi feito com os dados:
+- Extraídos apenas nome, resource_id, effect_id, md5, duração padrão, is_overlap (transições) e is_vip.
+- Nomes traduzidos para português do Brasil no campo "nome"; o nome original fica em "nome_original".
+- Os ids originais foram mantidos sem alteração.
+- Transições repetidas (mesmo resource_id) foram reunidas em uma opção só.
+- Itens marcados como pagos ("pago": true) ficam escondidos na tela. Nesta versão dos metadados nenhum veio marcado como pago.
+
+O formato JSON dos materiais gravados no rascunho (materials.transitions e materials.material_animations)
+segue o código de pyJianYingDraft/video_segment.py (classe Transition) e pyJianYingDraft/animation.py
+(classes Animation e Segment_animations) do mesmo projeto.
+
+Os efeitos visuais em si são recursos do próprio CapCut (identificados pelo resource_id); nenhum arquivo
+de efeito foi copiado. O CapCut pode precisar de internet para baixar o efeito na primeira vez.

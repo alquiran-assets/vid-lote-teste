@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vid Lote</title>
+<link rel="icon" type="image/png" href="/static/img/logo-64.png">
+<link rel="stylesheet" href="/static/fonts/inter.css">
+<link rel="stylesheet" href="/static/fonts/icons.css">
+<link rel="stylesheet" href="/static/capcut.css">
+<style>@font-face{font-family:'Anton';src:url(/static/fonts/Anton-Regular.ttf) format('truetype');font-display:swap}</style>
+<script src="/static/vendor/tailwind.js"></script>
+<script>
+tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary":"#3a2c00","inverse-surface":"#e2e2e8","error":"#ffb4ab","surface":"#15161b","on-secondary-fixed-variant":"#8d0052","surface-container-lowest":"#0f1014","error-container":"#93000a","surface-tint":"#c9bdff","on-error":"#690005","on-tertiary-fixed-variant":"#004c69","primary":"#c9bdff","secondary-fixed":"#ffd9e4","background":"#15161b","on-secondary":"#640039","on-secondary-fixed":"#3e0021","secondary-fixed-dim":"#ffb0cd","on-tertiary-fixed":"#001e2c","surface-container-high":"#262730","secondary":"#ffb0cd","outline-variant":"#2e3039","primary-fixed-dim":"#cabeff","surface-container":"#1e1f26","surface-container-low":"#191a20","tertiary-fixed":"#c4e7ff","inverse-primary":"#5a49b8","surface-dim":"#15161b","surface-bright":"#3a3c48","primary-fixed":"#e6deff","tertiary":"#ffd54a","on-tertiary-container":"#1f1700","on-surface":"#ffffff","surface-variant":"#2e3039","on-surface-variant":"#c3c6d1","inverse-on-surface":"#2f3035","tertiary-container":"#b8941f","on-background":"#ffffff","tertiary-fixed-dim":"#ffd54a","on-primary":"#1c0f5a","on-primary-container":"#ffffff","on-primary-fixed":"#1c0062","primary-container":"#8874e4","on-error-container":"#ffdad6","on-primary-fixed-variant":"#4816cb","secondary-container":"#a2015f","surface-container-highest":"#2e3039","outline":"#8a8d9b","on-secondary-container":"#ffafcc"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.375rem","xl":"0.5rem","2xl":"0.625rem","3xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","margin":"1.5rem","gutter":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","space-xl":"2rem","space-md":"1rem"},"fontFamily":{"body-lg":["Inter"],"headline-md":["Inter"],"headline-lg":["Inter"],"title-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Inter"],"label-xs":["Inter"],"display-lg":["Inter"],"code-sm":["JetBrains Mono"],"body-md":["Inter"],"label-md":["Inter"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.02em","fontWeight":"600"}],"title-sm":["15px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["28px",{"lineHeight":"36px","letterSpacing":"-0.025em","fontWeight":"700"}],"label-xs":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"700"}],"code-sm":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}]}}}};
+</script>
+<style>
+  html, body { margin: 0; padding: 0; background: #15161b; }
+  body { overscroll-behavior: none; }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; user-select: none; }
+  .icon-fill { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2e3039; border-radius: 10px; border: 2px solid #15161b; }
+  ::-webkit-scrollbar-thumb:hover { background: #3a3c48; }
+  .ca-gradient { background-image: linear-gradient(90deg, #8874e4, #5a49b8); }
+  /* seletor com input[type=checkbox] para vencer o plugin de formulários do Tailwind */
+  input[type=checkbox].ca-toggle { appearance: none; -webkit-appearance: none; width: 40px; height: 22px; padding: 0; border: 0; border-radius: 999px; background: #2e3039; background-image: none; color: transparent; position: relative; cursor: pointer; transition: background .2s; flex-shrink: 0; box-shadow: none; }
+  input[type=checkbox].ca-toggle::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #c9c4d8; transition: transform .2s, background .2s; }
+  input[type=checkbox].ca-toggle:checked, input[type=checkbox].ca-toggle:checked:hover, input[type=checkbox].ca-toggle:checked:focus { background: #8874e4; background-image: none; border: 0; }
+  input[type=checkbox].ca-toggle:focus { outline: none; box-shadow: 0 0 0 3px rgba(148,125,255,.35); }
+  input[type=checkbox].ca-toggle:checked::after { transform: translateX(18px); background: #fff; }
+  input[type=checkbox].ca-toggle:disabled { opacity: .4; cursor: not-allowed; }
+  input[type=range].ca-range { appearance: none; background: transparent; width: 100%; }
+  input[type=range].ca-range::-webkit-slider-runnable-track { height: 6px; border-radius: 6px; background: #2e3039; }
+  input[type=range].ca-range::-webkit-slider-thumb { appearance: none; width: 18px; height: 18px; border-radius: 50%; background: #cabeff; margin-top: -6px; box-shadow: 0 0 0 4px rgba(148,125,255,.25); }
+  .ca-fade-in { animation: caFade .25s ease-out; }
+  @keyframes caFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .ca-spin { animation: caSpin 1s linear infinite; }
+  @keyframes caSpin { to { transform: rotate(360deg); } }
+  .ca-shimmer { background: linear-gradient(90deg, #191a20 0%, #262730 50%, #191a20 100%); background-size: 200% 100%; animation: caShim 1.4s infinite; }
+  @keyframes caShim { to { background-position: -200% 0; } }
+</style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary min-h-screen">
+<div id="app"></div>
+<div id="toasts" class="fixed bottom-6 right-6 z-[100] flex flex-col gap-2 items-end pointer-events-none"></div>
+<div id="modal-root"></div>
+<script src="/static/js/core.js"></script>
+<script src="/static/js/views/inicio.js"></script>
+<script src="/static/js/views/projeto.js"></script>
+<script src="/static/js/views/novo.js"></script>
+<script src="/static/js/views/capcut-live.js"></script>
+<script src="/static/js/views/editar.js"></script>
+<script src="/static/js/views/processando.js"></script>
+<script src="/static/js/views/resultado.js"></script>
+<script src="/static/js/views/exportar.js"></script>
+<script src="/static/js/views/historico.js"></script>
+<script src="/static/js/views/lote-legenda.js"></script>
+<script src="/static/js/views/lote.js"></script>
+<script src="/static/js/views/frases.js"></script>
+<script src="/static/js/views/shorts.js"></script>
+<script src="/static/js/views/predefinicoes.js"></script>
+<script src="/static/js/views/entrar.js"></script>
+<script src="/static/js/views/legenda.js"></script>
+<script src="/static/js/views/musicas.js"></script>
+<script src="/static/js/views/marca.js"></script>
+<script src="/static/js/views/configuracoes.js"></script>
+<script>CA.start();</script>
+</body>
+</html>

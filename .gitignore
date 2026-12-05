@@ -1,0 +1,13 @@
+# vídeos, músicas, conta e cache ficam só no PC
+data/*
+!data/music/
+__pycache__/
+*.pyc
+# ferramentas opcionais: só os scripts e LICENSE vão para o git
+ferramentas/*/venv/
+ferramentas/*/modelos/
+ferramentas/**/*.exe
+ferramentas/**/*.dll
+ferramentas/**/*.v3
+ferramentas/modelos/
+_guardado/
